@@ -31,7 +31,7 @@ a {
 .header {
   margin: 0.625rem;
   width: 90%;
-  max-width: 18.75rem;
+  max-width: 16rem;
   position: fixed;
 }
 
@@ -76,10 +76,6 @@ ul {
 
 .thin {
   font-family: "thin";
-}
-
-.text_indent {
-  text-indent: 1.8rem;
 }
 
 .instagram,
